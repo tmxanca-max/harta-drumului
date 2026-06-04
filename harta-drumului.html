@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harta Drumului — Genesyum</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #0a0a0a;
+    font-family: 'DM Sans', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 680px;
+  }
+
+  .header {
+    text-align: center;
+    margin-bottom: 56px;
+    animation: fadeDown 0.8s ease both;
+  }
+
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #c8a96e;
+    border: 1px solid #c8a96e44;
+    padding: 6px 16px;
+    border-radius: 100px;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 8vw, 58px);
+    font-weight: 900;
+    color: #fff;
+    line-height: 1.1;
+    margin-bottom: 12px;
+  }
+
+  h1 span {
+    color: #c8a96e;
+  }
+
+  .subtitle {
+    font-size: 15px;
+    color: #666;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+  }
+
+  .road {
+    position: relative;
+    padding-left: 32px;
+  }
+
+  .road::before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 24px;
+    bottom: 24px;
+    width: 2px;
+    background: linear-gradient(to bottom, #c8a96e, #c8a96e44, transparent);
+  }
+
+  .step {
+    position: relative;
+    margin-bottom: 28px;
+    animation: fadeRight 0.6s ease both;
+  }
+
+  .step:nth-child(1) { animation-delay: 0.1s; }
+  .step:nth-child(2) { animation-delay: 0.2s; }
+  .step:nth-child(3) { animation-delay: 0.3s; }
+  .step:nth-child(4) { animation-delay: 0.4s; }
+  .step:nth-child(5) { animation-delay: 0.5s; }
+  .step:nth-child(6) { animation-delay: 0.6s; }
+
+  .step-dot {
+    position: absolute;
+    left: -26px;
+    top: 24px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #c8a96e;
+    border: 2px solid #0a0a0a;
+    box-shadow: 0 0 0 3px #c8a96e33;
+  }
+
+  .step-inner {
+    background: #141414;
+    border: 1px solid #222;
+    border-radius: 16px;
+    padding: 24px 28px;
+    transition: border-color 0.3s, transform 0.3s;
+    cursor: default;
+  }
+
+  .step-inner:hover {
+    border-color: #c8a96e55;
+    transform: translateX(4px);
+  }
+
+  .step-number {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #c8a96e;
+    margin-bottom: 6px;
+  }
+
+  .step-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+
+  .step-desc {
+    font-size: 14px;
+    color: #888;
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  .step-desc strong {
+    color: #bbb;
+    font-weight: 500;
+  }
+
+  .footer {
+    margin-top: 48px;
+    text-align: center;
+    animation: fadeUp 0.8s ease 0.8s both;
+  }
+
+  .footer-box {
+    background: linear-gradient(135deg, #c8a96e11, #c8a96e05);
+    border: 1px solid #c8a96e33;
+    border-radius: 16px;
+    padding: 28px 32px;
+  }
+
+  .footer-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 8px;
+  }
+
+  .footer-sub {
+    font-size: 13px;
+    color: #555;
+  }
+
+  .footer-sub span {
+    color: #c8a96e;
+    font-weight: 500;
+  }
+
+  .genesyum {
+    margin-top: 20px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #333;
+  }
+
+  @keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeRight {
+    from { opacity: 0; transform: translateX(-16px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <div class="tag">Genesyum · Ghid Gratuit</div>
+    <h1>Harta <span>Drumului</span></h1>
+    <p class="subtitle">De unde începi și unde ajungi în dropshipping</p>
+  </div>
+
+  <div class="road">
+
+    <div class="step">
+      <div class="step-dot"></div>
+      <div class="step-inner">
+        <div class="step-number">Etapa 01</div>
+        <div class="step-title">Înțelegi modelul</div>
+        <div class="step-desc">Ce este dropshipping, cum funcționează, de ce <strong>nu ai nevoie de stoc, birou sau angajați.</strong> Îți dai seama că nu e magie — e un sistem.</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-dot"></div>
+      <div class="step-inner">
+        <div class="step-number">Etapa 02</div>
+        <div class="step-title">Alegi nișa și produsul</div>
+        <div class="step-desc">Nu orice produs. Înveți cum să alegi ceva <strong>care se vinde deja,</strong> fără să riști banii pe ghicite.</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-dot"></div>
+      <div class="step-inner">
+        <div class="step-number">Etapa 03</div>
+        <div class="step-title">Construiești magazinul</div>
+        <div class="step-desc">Un magazin simplu, curat, care inspiră încredere. <strong>Fără cunoștințe tehnice avansate.</strong></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-dot"></div>
+      <div class="step-inner">
+        <div class="step-number">Etapa 04</div>
+        <div class="step-title">Găsești furnizorul</div>
+        <div class="step-desc">Cineva care livrează în locul tău, direct la client. <strong>Tu nu atingi produsul niciodată.</strong></div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-dot"></div>
+      <div class="step-inner">
+        <div class="step-number">Etapa 05</div>
+        <div class="step-title">Aduci clienți</div>
+        <div class="step-desc">Prin reclame plătite — simplu, <strong>cu buget mic la început.</strong> Înveți ce funcționează și scalezi.</div>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-dot"></div>
+      <div class="step-inner">
+        <div class="step-number">Etapa 06</div>
+        <div class="step-title">Optimizezi și crești</div>
+        <div class="step-desc">Primele vânzări vin. Înțelegi ce merge, ce nu. <strong>Crești bugetul, crești veniturile.</strong></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    <div class="footer-box">
+      <div class="footer-text">Nicio etapă nu e opțională.</div>
+      <div class="footer-sub">Și nicio etapă nu e imposibilă — <span>cu claritate și un plan.</span></div>
+    </div>
+    <div class="genesyum">Genesyum</div>
+  </div>
+
+</div>
+</body>
+</html>
